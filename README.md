@@ -22,6 +22,7 @@ I build the backend and developer tooling needed to support these two specialtie
 | --- | --- | --- |
 | **Reqistry** | Flutter Android client and API discovery platform; shared health and trust evidence available to AI clients through MCP. | [Product](https://reqistry.dev) · [Android source](https://github.com/reqistry/reqistry-app) · [MCP](https://docs.reqistry.dev/mcp/install) |
 | **Dart OpenAI** | Unofficial typed Dart/Flutter SDK for the OpenAI API, including streaming and tool calling. | [Source](https://github.com/anasfik/openai) · [Package](https://pub.dev/packages/dart_openai) |
+| **Replicate Dart** | Revived community Dart/Flutter SDK for the Replicate HTTP API: 36 documented operations, typed predictions, SSE streaming and a backend-proxy integration path. Verified with 20 mock tests on both supported Dart versions. | [Source](https://github.com/anasfik/replicate) · [API coverage](https://github.com/anasfik/replicate/blob/main/doc/API_COVERAGE.md) |
 | **FlutterGuard** | Offline Android APK inspection and a source-built CLI sharing a Kotlin engine; separates evidence from leads and supports release audit workflows. | [Product](https://flutterguard.dev) · [Source](https://github.com/anasfik/FlutterGuard) · [CI action](https://github.com/anasfik/flutterguard-action) |
 | **Gathr Gives** | Contribution to a production Flutter app for events and communities. | [Product](https://gathr.gives) · [Case study](https://gwhyyy.com/work/gathr) |
 | **Rollee** | Flutter SDK integration with Rollee’s data API. | [SDK](https://pub.dev/packages/getrollee_flutter_sdk) · [Case study](https://gwhyyy.com/work/rollee-connect) |
@@ -34,7 +35,6 @@ I build the backend and developer tooling needed to support these two specialtie
 | Project | What it delivers |
 | --- | --- |
 | [**Flutter Copilot**](https://github.com/anasfik/flutter_copilot) | AI-operated Flutter interfaces through native UI semantics, custom tools, confirmations and recovery. [Package](https://pub.dev/packages/flutter_copilot) · [Demo](https://github.com/user-attachments/assets/7dcb8504-00b3-4f68-80d3-19f74df75417) |
-| [**Replicate Dart**](https://github.com/anasfik/replicate) | Community-maintained client for machine-learning predictions, real-time status streaming and model API integration. |
 | [**Agent Forensics**](https://github.com/anasfik/agent-forensics) | Local-first analysis of AI coding-agent sessions, with deterministic diagnostics and comparative execution reports. |
 
 ### Mobile SDKs & Flutter components
