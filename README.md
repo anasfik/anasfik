@@ -4,7 +4,7 @@
 
 Production Flutter apps. Practical AI solutions.
 
-I’m an independent engineer building mobile products and integrating AI into real software. I work across the app, SDK and API layers so the experience is dependable from the interface to the underlying systems.
+I build production mobile products and integrate AI into real software. From app architecture and SDKs to backend integration, testing, release and maintenance, I focus on dependable software that solves practical problems.
 
 [Portfolio](https://gwhyyy.com) · [Selected work](https://gwhyyy.com/work) · [Résumé](https://gwhyyy.com/resume) · [Discuss a project](https://gwhyyy.com/contact)
 
@@ -29,8 +29,33 @@ I build the backend and developer tooling needed to support these two specialtie
 
 ## More open source
 
-- [**Flutter Copilot**](https://github.com/anasfik/flutter_copilot) — experimental AI-operated Flutter interfaces using native UI semantics. [Demo](https://github.com/user-attachments/assets/7dcb8504-00b3-4f68-80d3-19f74df75417)
-- [**Dart Nostr**](https://github.com/anasfik/nostr) — Dart/Flutter SDK for relay connections, event signing and typed subscriptions. [Package](https://pub.dev/packages/dart_nostr)
+### AI solutions & developer tooling
+
+| Project | What it delivers |
+| --- | --- |
+| [**Flutter Copilot**](https://github.com/anasfik/flutter_copilot) | AI-operated Flutter interfaces through native UI semantics, custom tools, confirmations and recovery. [Package](https://pub.dev/packages/flutter_copilot) · [Demo](https://github.com/user-attachments/assets/7dcb8504-00b3-4f68-80d3-19f74df75417) |
+| [**Replicate Dart**](https://github.com/anasfik/replicate) | Community-maintained client for machine-learning predictions, real-time status streaming and model API integration. |
+| [**Agent Forensics**](https://github.com/anasfik/agent-forensics) | Local-first analysis of AI coding-agent sessions, with deterministic diagnostics and comparative execution reports. |
+
+### Mobile SDKs & Flutter components
+
+| Project | What it delivers |
+| --- | --- |
+| [**Dart Nostr**](https://github.com/anasfik/nostr) | Cross-platform Nostr SDK with relay transport, signed events, encrypted messaging and typed subscriptions. [Package](https://pub.dev/packages/dart_nostr) |
+| [**Flutter Nostr**](https://github.com/anasfik/flutter_nostr) | Flutter-native components for social feeds, event enrichment, caching and pagination. |
+| [**YouCan Pay**](https://github.com/anasfik/youcan_pay) | Community Dart/Flutter client for YouCan Pay payment and account APIs. |
+| [**Transitioned Indexed Stack**](https://github.com/anasfik/transitioned_indexed_stack) | Reusable Flutter widgets for animated transitions between screens and indexed children. |
+| [**Nostr Relay Management**](https://github.com/anasfik/nostr_relay_management) | Typed NIP-86 relay administration APIs for Dart/Flutter, including authenticated requests. [Package](https://pub.dev/packages/nostr_relay_management_api) |
+
+### Release quality & protocol integration
+
+| Project | What it delivers |
+| --- | --- |
+| [**FlutterGuard Action**](https://github.com/anasfik/flutterguard-action) | GitHub Actions integration for Flutter APK inspection and redacted SARIF reporting in CI. |
+| [**Dart BOLT 12 Decoder**](https://github.com/anasfik/dart_bolt12_decoder) | Dart decoding utilities for Lightning offers, invoice requests and invoices. |
+| [**Dart BIP 353**](https://github.com/anasfik/dart_bip353) | DNS-based resolution of human-readable Bitcoin payment addresses for app and wallet integrations. |
+
+[Browse all public repositories](https://github.com/anasfik?tab=repositories).
 
 ## Work with me
 
