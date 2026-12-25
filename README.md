@@ -22,7 +22,7 @@ I build the backend and developer tooling needed to support these two specialtie
 | --- | --- | --- |
 | **Reqistry** | Flutter Android client and API discovery platform; shared health and trust evidence available to AI clients through MCP. | [Product](https://reqistry.dev) · [Android source](https://github.com/reqistry/reqistry-app) · [MCP](https://docs.reqistry.dev/mcp/install) |
 | **Dart OpenAI** | Unofficial typed Dart/Flutter SDK for the OpenAI API, including streaming and tool calling. | [Source](https://github.com/anasfik/openai) · [Package](https://pub.dev/packages/dart_openai) |
-| **Replicate Dart** | Revived community Dart/Flutter SDK for the Replicate HTTP API: 36 documented operations, typed predictions, SSE streaming and a backend-proxy integration path. Verified with 20 mock tests on both supported Dart versions. | [Source](https://github.com/anasfik/replicate) · [API coverage](https://github.com/anasfik/replicate/blob/main/doc/API_COVERAGE.md) |
+| **Replicate Dart** | Revived community Dart/Flutter SDK for the Replicate HTTP API: 36 documented operations, typed predictions, SSE streaming and a backend-proxy integration path. The 2.0.0 source on main passes 20 mock tests on both supported Dart versions; registry release pending. | [Source](https://github.com/anasfik/replicate) · [API coverage](https://github.com/anasfik/replicate/blob/main/doc/API_COVERAGE.md) |
 | **FlutterGuard** | Offline Android APK inspection and a source-built CLI sharing a Kotlin engine; separates evidence from leads and supports release audit workflows. | [Product](https://flutterguard.dev) · [Source](https://github.com/anasfik/FlutterGuard) · [CI action](https://github.com/anasfik/flutterguard-action) |
 | **Gathr Gives** | Contribution to a production Flutter app for events and communities. | [Product](https://gathr.gives) · [Case study](https://gwhyyy.com/work/gathr) |
 | **Rollee** | Flutter SDK integration with Rollee’s data API. | [SDK](https://pub.dev/packages/getrollee_flutter_sdk) · [Case study](https://gwhyyy.com/work/rollee-connect) |
@@ -41,10 +41,10 @@ I build the backend and developer tooling needed to support these two specialtie
 
 | Project | What it delivers |
 | --- | --- |
-| [**Dart Nostr**](https://github.com/anasfik/nostr) | Cross-platform Nostr SDK with relay transport, signed events, encrypted messaging and typed subscriptions. [Package](https://pub.dev/packages/dart_nostr) |
-| [**Flutter Nostr**](https://github.com/anasfik/flutter_nostr) | Flutter-native components for social feeds, event enrichment, caching and pagination. |
-| [**YouCan Pay**](https://github.com/anasfik/youcan_pay) | Community Dart/Flutter client for YouCan Pay payment and account APIs. |
-| [**Transitioned Indexed Stack**](https://github.com/anasfik/transitioned_indexed_stack) | Reusable Flutter widgets for animated transitions between screens and indexed children. |
+| [**Dart Nostr**](https://github.com/anasfik/nostr) | Cross-platform Nostr SDK with relay transport, signed events, encrypted messaging and typed subscriptions. [Package](https://pub.dev/packages/dart_nostr) · [Docs](https://nostr.gwhyyy.com/docs/) |
+| [**Flutter Nostr**](https://github.com/anasfik/flutter_nostr) | Flutter-native components for social feeds, event enrichment, caching and pagination. [Package](https://pub.dev/packages/flutter_nostr) |
+| [**YouCan Pay**](https://github.com/anasfik/youcan_pay) | Community Dart/Flutter client for YouCan Pay payment and account APIs. [Package](https://pub.dev/packages/youcan_pay) |
+| [**Transitioned Indexed Stack**](https://github.com/anasfik/transitioned_indexed_stack) | Reusable Flutter widgets for animated transitions between screens and indexed children. [Package](https://pub.dev/packages/transitioned_indexed_stack) |
 | [**Nostr Relay Management**](https://github.com/anasfik/nostr_relay_management) | Typed NIP-86 relay administration APIs for Dart/Flutter, including authenticated requests. [Package](https://pub.dev/packages/nostr_relay_management_api) |
 
 ### Release quality & protocol integration
@@ -52,8 +52,8 @@ I build the backend and developer tooling needed to support these two specialtie
 | Project | What it delivers |
 | --- | --- |
 | [**FlutterGuard Action**](https://github.com/anasfik/flutterguard-action) | GitHub Actions integration for Flutter APK inspection and redacted SARIF reporting in CI. |
-| [**Dart BOLT 12 Decoder**](https://github.com/anasfik/dart_bolt12_decoder) | Dart decoding utilities for Lightning offers, invoice requests and invoices. |
-| [**Dart BIP 353**](https://github.com/anasfik/dart_bip353) | DNS-based resolution of human-readable Bitcoin payment addresses for app and wallet integrations. |
+| [**Dart BOLT 12 Decoder**](https://github.com/anasfik/dart_bolt12_decoder) | Dart decoding utilities for Lightning offers, invoice requests and invoices. [Package](https://pub.dev/packages/dart_bolt12_decoder) |
+| [**Dart BIP 353**](https://github.com/anasfik/dart_bip353) | DNS-based resolution of human-readable Bitcoin payment addresses for app and wallet integrations. [Package](https://pub.dev/packages/dart_bip353) |
 
 [Browse all public repositories](https://github.com/anasfik?tab=repositories).
 
